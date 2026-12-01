@@ -4,7 +4,7 @@ I design and ship AI systems that run in the real world: a production invoice pr
 
 ## Featured work
 
-- **[Cuadrano](https://cuadrano.com)** — invoice intake and IVA records for Spanish autónomos, with a local-first LLM path. Source repo coming after a private review.
+- **[Cuadrano](https://github.com/yahya-cblfe/cuadrano)** — invoice intake and IVA records for Spanish autónomos, with a local-first LLM path. **[Live site](https://cuadrano.com)**
 - **[Local invoice AI](https://github.com/yahya-cblfe/local-invoice-ai)** — local Qwen/Ollama invoice classifier fine-tuned for hard real-world scans and phone photos.
 - **[3D web tours](https://github.com/yahya-cblfe/demos-3d)** — interactive three.js tours for hospitality and venues in the Empordà. **[Open the live gallery](https://yahya-cblfe.github.io/demos-3d/)**
 - **[AI receptionist](https://github.com/yahya-cblfe/voice-receptionist)** — voice agent for appointment-heavy local businesses.
